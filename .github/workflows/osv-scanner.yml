@@ -123,7 +123,7 @@ jobs:
       - name: Run OSV-Scanner (JSON)
         id: scan
         continue-on-error: true
-        uses: google/osv-scanner-action/osv-scanner-action@0e457b42d0120153c352875e9b758b1e5c58c7e5 # v2.7.1
+        uses: google/osv-scanner-action/osv-scanner-action@d3c1414ded37de590f207572e37a7d180f1d0ef7 # v2.7.1
         with:
           scan-args: |-
             --format=json
@@ -132,7 +132,7 @@ jobs:
 
       - name: Run OSV-Scanner (SARIF)
         continue-on-error: true
-        uses: google/osv-scanner-action/osv-scanner-action@0e457b42d0120153c352875e9b758b1e5c58c7e5 # v2.7.1
+        uses: google/osv-scanner-action/osv-scanner-action@d3c1414ded37de590f207572e37a7d180f1d0ef7 # v2.7.1
         with:
           scan-args: |-
             --format=sarif
